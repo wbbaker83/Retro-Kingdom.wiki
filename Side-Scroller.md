@@ -1,6 +1,6 @@
-**Controls**
+### **Controls**
 
-Editing Mode & Play Mode:
+**Editing Mode & Play Mode:**
 
 Left/Right = DPad Left/Right or A/D
 
@@ -10,9 +10,10 @@ Jump = A or Space
 
 [Keyboard Only] Toggle Editing Mode = E
 
-[Keyboard/Mouse Only] Editing Mode: 
+**[Keyboard/Mouse Only] Editing Mode: **
 
 Camera Controls = Arrow Keys
+
 Grab Object = Mouse Point & Click
 
         w/ object grabbed:
