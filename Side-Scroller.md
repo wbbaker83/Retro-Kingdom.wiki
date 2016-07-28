@@ -10,7 +10,7 @@ Jump = A or Space
 
 [Keyboard Only] Toggle Editing Mode = E
 
-**[Keyboard/Mouse Only] Editing Mode: **
+**Editing Mode: ** [Keyboard Only]
 
 Camera Controls = Arrow Keys
 
