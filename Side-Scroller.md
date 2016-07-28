@@ -14,8 +14,13 @@ Jump = A or Space
 
 Camera Controls = Arrow Keys
 Grab Object = Mouse Point & Click
+
         w/ object grabbed:
+
         Growshrink = - and + [Numpad]
+
         Add/Del Width =  4 and 6 [Numpad]
+
         Add/Del Height = 2 and 8 [Numpad]
+
         Switch Object Type = 5 [Numpad]
