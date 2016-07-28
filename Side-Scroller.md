@@ -2,13 +2,12 @@
 
 Editing Mode & Play Mode:
 
-(Action=Gamepad or Keyboard)
-
 Left/Right = DPad Left/Right or A/D
 
 Menu = Start or Enter
 
 Jump = A or Space
+
 [Keyboard Only] Toggle Editing Mode = E
 
 [Keyboard/Mouse Only] Editing Mode: 
