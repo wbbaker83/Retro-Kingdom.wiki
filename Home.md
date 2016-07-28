@@ -1,1 +1,1 @@
-Welcome to the Retro-Kingdom wiki!
+Welcome to the Retro-Kingdom wiki! Most info can be found at the [Games](Games) Page.
