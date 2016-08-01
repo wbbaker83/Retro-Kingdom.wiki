@@ -27,3 +27,6 @@ Grab Object = Mouse Point & Click
         Add/Del Height = 2 and 8 [Numpad]
 
         Switch Object Type = 5 [Numpad]
+
+
+Attach New Object To Mouse = 0 [Numpad]
